@@ -1,0 +1,6 @@
+{
+  "name": "vCard - Personal Portfolio",
+  "description": "Dark minimalist personal vCard portfolio featuring About, Resume, filterable Portfolio showcase, Blog, and Contact sections.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
